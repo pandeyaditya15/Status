@@ -9,7 +9,16 @@ const chips = [
   { label: "Champions League", icon: "trophy" },
 ];
 
-const sections = [
+type HomeCard = {
+  id: string;
+  name: string;
+  subtitle: string;
+  image: string;
+  avatar: string;
+  verified?: boolean;
+};
+
+const sections: { title: string; action: string; cards: HomeCard[] }[] = [
   {
     title: "Press & Media",
     action: "View all",
